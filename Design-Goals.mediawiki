@@ -1,0 +1,9 @@
+= Design Goals =
+* Pure python requiring no modules outside of the standard library.
+* One step install. Run from the source directory without any configuration.
+* Transparent coding.  A casual python programmer should find it easy to understand every part of the code.
+* Easy client configuration:
+** Very forgiving of client connection parameters.
+** Minimal internal state to help poorly implemented clients succeed.
+* Simple command line interface.  Configuration file name is the only parameter.
+* Provide the appearance of standards compliance while keeping minimal internal state.
