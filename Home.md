@@ -1,2 +1,5 @@
 #BareMail
+
 [[TODO]]
+
+[[Design Goals]]
