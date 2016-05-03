@@ -8,3 +8,4 @@
 == Secondary ==
 * Service multiple ports
 * Entry points other than SMTP for scripts/program without email support
+* Code for Python3 compatibility
