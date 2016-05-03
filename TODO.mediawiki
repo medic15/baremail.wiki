@@ -1,11 +1,15 @@
 == First Priority ==
-* Figure out daemon mode and its interaction with different init systems
-* Restrict POP to single connection to prevent contention in maildir
-* Rework code for proper exception handling and reporting
-* Add proper doc strings to the code
-* Create documentation for init file
+* Figure out daemon mode and its interaction with different init systems.
+* Restrict POP to single connection to prevent contention in maildir.
+* Rework code for proper exception handling and reporting.
+* Add proper doc strings to the code.
+* Create documentation for init file.
 
 == Secondary ==
-* Service multiple ports
-* Entry points other than SMTP for scripts/program without email support
-* Code for Python3 compatibility
+* Service multiple SMTP ports.  Some clients only support port 25 or port 587.
+* Entry points other than SMTP for scripts/program without email support.
+* Code for Python3 compatibility.
+
+== Pie In the Sky ==
+* Support STARTTLS so POP3 port can face the Internet. This almost certainly would violate the core design goals.
+* Support IMAP.
